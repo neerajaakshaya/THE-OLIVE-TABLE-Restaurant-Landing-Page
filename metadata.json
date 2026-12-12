@@ -1,0 +1,6 @@
+{
+  "name": "The Olive Table",
+  "description": "Fine Mediterranean Dining — Explore our seasonal menu, chef's special, gallery, and table reservations at The Olive Table.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

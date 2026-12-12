@@ -1,0 +1,1206 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Olive Table — Fine Mediterranean Dining</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8e020d0fd135b3b0===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C59B38',
+        'accent-hover': '#B38B29',
+        'accent-soft': '#EEC059',
+        'on-accent': '#1D1B16',
+        'cream': '#FFF9EF',
+        'beige': '#EDE7DE',
+        'light-primary': '#27371A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#3D4E2F',
+        'light-on-primary-container': '#E3F8CD',
+        'light-secondary': '#795900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDCE66',
+        'light-on-secondary-container': '#261A00',
+        'light-tertiary': '#47293B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FFF9EF',
+        'light-on-background': '#1D1B16',
+        'light-surface': '#FFF9EF',
+        'light-surface-dim': '#DFD9D1',
+        'light-surface-bright': '#FFF9EF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9F3EA',
+        'light-surface-container': '#F3EDE4',
+        'light-surface-container-high': '#EDE7DE',
+        'light-surface-container-highest': '#E7E2D9',
+        'light-on-surface': '#1D1B16',
+        'light-surface-variant': '#E1E4D8',
+        'light-on-surface-variant': '#44483F',
+        'light-outline': '#75786E',
+        'light-outline-variant': '#C5C8BC',
+        'light-inverse-surface': '#32302A',
+        'light-inverse-on-surface': '#F6F0E7',
+        'light-scrim': '#000000',
+        'dark-primary': '#B9CDA5',
+        'dark-on-primary': '#253518',
+        'dark-primary-container': '#3D4E2F',
+        'dark-on-primary-container': '#E3F8CD',
+        'dark-secondary': '#EEC059',
+        'dark-on-secondary': '#3F2E00',
+        'dark-secondary-container': '#8E6A00',
+        'dark-on-secondary-container': '#FFF3E0',
+        'dark-tertiary': '#E7BAD1',
+        'dark-on-tertiary': '#452739',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#15130E',
+        'dark-on-background': '#E7E2D9',
+        'dark-surface': '#15130E',
+        'dark-surface-dim': '#15130E',
+        'dark-surface-bright': '#3B3933',
+        'dark-surface-container-lowest': '#100E09',
+        'dark-surface-container-low': '#1D1B16',
+        'dark-surface-container': '#211F1A',
+        'dark-surface-container-high': '#2C2A24',
+        'dark-surface-container-highest': '#37352F',
+        'dark-on-surface': '#E7E2D9',
+        'dark-surface-variant': '#44483F',
+        'dark-on-surface-variant': '#C5C8BC',
+        'dark-outline': '#8F9287',
+        'dark-outline-variant': '#44483F',
+        'dark-inverse-surface': '#E7E2D9',
+        'dark-inverse-on-surface': '#32302A',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '600ms',
+        'menu-drawer': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'menu-drawer': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'menu-drawer': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Commissioner:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+
+    @keyframes heroFadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(18px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-hero-1 {
+      animation: heroFadeUp 650ms cubic-bezier(0.22, 1, 0.36, 1) 80ms both;
+    }
+    .animate-hero-2 {
+      animation: heroFadeUp 650ms cubic-bezier(0.22, 1, 0.36, 1) 200ms both;
+    }
+    .animate-hero-3 {
+      animation: heroFadeUp 650ms cubic-bezier(0.22, 1, 0.36, 1) 340ms both;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-hero-1,
+      .animate-hero-2,
+      .animate-hero-3 {
+        animation: none;
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-accent-soft selection:text-on-accent">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-40 w-full bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+
+        <!-- Brand Logo -->
+        <a href="#home" class="inline-flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+          <svg class="w-8 h-8 text-light-primary shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <circle cx="18" cy="18" r="16.5" stroke="currentColor" stroke-width="1.25" class="text-accent"></circle>
+            <path d="M11 24C14.5 21.5 19.5 16.5 24.5 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            <ellipse cx="15" cy="15.5" rx="2.4" ry="4" transform="rotate(-35 15 15.5)" fill="currentColor" class="text-light-primary"></ellipse>
+            <ellipse cx="21" cy="20" rx="2.2" ry="3.8" transform="rotate(20 21 20)" fill="currentColor" class="text-light-primary-container"></ellipse>
+            <circle cx="19.5" cy="14" r="2.1" fill="currentColor" class="text-accent"></circle>
+          </svg>
+          <span class="font-headline text-headline-md tracking-wider text-light-primary uppercase whitespace-nowrap" data-design-text-token="headline-md">THE OLIVE TABLE</span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-gutter-xl" aria-label="Primary navigation">
+          <a href="#home" class="relative py-gutter-xs font-label text-label-lg text-light-primary after:content-[&#39;&#39;] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:bg-accent transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#about" class="py-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#menu" class="py-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Menu</span>
+          </a>
+          <a href="#gallery" class="py-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Gallery</span>
+          </a>
+          <a href="#contact" class="py-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <!-- Desktop CTA & Mobile Menu Trigger -->
+        <div class="flex items-center gap-gutter-md">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-accent text-on-accent font-label text-label-lg hover:bg-accent-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 active:scale-[0.98] transition-colors transition-transform duration-state-change ease-state-change whitespace-nowrap">
+            <span data-design-text-token="label-lg">Book a Table</span>
+          </button>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-open" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-controls="mobile-nav-drawer" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm text-light-on-surface hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <!-- COMPONENT: drawer-left -->
+    <dialog id="mobile-nav-drawer" data-component-id="drawer-left" data-component-type="drawer" data-component-variant="left" aria-labelledby="drawer-left-01-title" class="m-0 h-full max-h-full w-80 max-w-[85vw] bg-light-surface text-light-on-surface border-r border-light-outline-variant p-0 backdrop:bg-light-scrim/60">
+      <header class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+        <h2 id="drawer-left-01-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tracking-wide uppercase">THE OLIVE TABLE</h2>
+        <button id="mobile-menu-close" type="button" aria-label="Close navigation" class="inline-flex items-center justify-center w-10 h-10 rounded-sm text-light-on-surface hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </header>
+      <div class="p-gutter-lg flex flex-col justify-between gap-gutter-xl">
+        <nav class="flex flex-col gap-gutter-sm" aria-label="Mobile navigation">
+          <a href="#home" class="px-gutter-sm py-gutter-sm rounded-sm bg-light-surface-container-low font-label text-label-lg text-light-primary">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#about" class="px-gutter-sm py-gutter-sm rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#menu" class="px-gutter-sm py-gutter-sm rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Menu</span>
+          </a>
+          <a href="#gallery" class="px-gutter-sm py-gutter-sm rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Gallery</span>
+          </a>
+          <a href="#contact" class="px-gutter-sm py-gutter-sm rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="pt-gutter-md border-t border-light-outline-variant">
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm bg-accent text-on-accent font-label text-label-lg hover:bg-accent-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Book a Table</span>
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Main Hero Section -->
+    <main id="home" class="flex-1 flex flex-col">
+      <section class="relative w-full flex-1 min-h-[680px] md:min-h-[760px] flex items-center overflow-hidden bg-light-primary">
+
+        <!-- Full-Width Gourmet Photography -->
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAg9NXFCH_6CGyVszJeY4Cv4qUP23d92MYcsLZatGzPcb81S3py3htI1yu8ibBlHWoOBcrC4GyZY5RdCEKXFibYXdyHl-3xChEKeycEkGheR-Ik8LGiJq2oiRLcP78rVdMpnVKvoaG1i7XRrW0e0fMg7r72Z4KG9xJ69DGjaUIshm5lb_Y-GzGMwU9ZBYCqJcOKHGOj-I8oy29IxP6-0iv7q2VuDDXypJbCltpWU63boFAQC1KoWsBjtf3_8XI" alt="Herb-crusted sea bass plated with golden olive oil, charred artichokes, and microgreens by candlelight" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="7d4cb8aa0c10f290===../../images/hero_gourmet_dining.jpg">
+
+        <!-- Sophisticated Dark Overlay Scrim -->
+        <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-r from-light-scrim/85 via-light-scrim/60 to-light-scrim/25"></div>
+        <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-light-scrim/70 via-transparent to-light-scrim/30"></div>
+
+        <!-- Hero Content Container -->
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-page-margin md:px-gutter-xl py-section-sm md:py-section-lg">
+          <div class="max-w-2xl flex flex-col items-start gap-gutter-lg">
+
+            <!-- Subtle Gold Hairline Accent -->
+            <div class="w-16 h-0.5 bg-accent animate-hero-1" aria-hidden="true"></div>
+
+            <!-- Main Heading -->
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-cream text-balance animate-hero-1">A Taste Worth Remembering.</h1>
+
+            <!-- Subtitle -->
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-beige text-pretty max-w-prose animate-hero-2">Experience exceptional flavours, fresh ingredients, and unforgettable dining.</p>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm animate-hero-3">
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-sm bg-light-primary text-light-on-primary border border-accent/60 font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cream focus-visible:ring-offset-2 active:scale-[0.98] transition-colors transition-transform duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Explore Our Menu</span>
+              </button>
+
+              <!-- COMPONENT: button-with-icon -->
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-sm bg-accent text-on-accent font-label text-label-lg hover:bg-accent-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 active:scale-[0.98] transition-colors transition-transform duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">restaurant</span>
+                <span data-design-text-token="label-lg">Reserve a Table</span>
+              </button>
+            </div>
+
+          </div>
+        </div>
+
+      </section>
+
+      <!-- About Us Section -->
+      <section id="about" class="w-full bg-light-surface py-section-sm md:py-section-lg border-t border-light-outline-variant/50">
+        <div class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-section-sm items-center">
+
+          <!-- Editorial Photography -->
+          <div class="lg:col-span-6">
+            <div class="relative rounded-md overflow-hidden border border-light-outline-variant/60 bg-light-surface-container-high">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAjgPOeWZUVBd81WVUbI7hwPOCrZXoFxEOpSs222olxZmge6RTt_k1m5OXse0kbU0FPBNYXL4oKXjM10W5oMASQ4Ik-2rQUAe53PJJ53leptU7VGwIsIjm0hSdkHutGXiAc8Cqnu9VVQyn-iH0NfPe_o3ZeVlU_Z3S9t6dvGPN41c5w5QwsCBh_NDLc1cFmftdz6PUHmCyUny7uNpCWU-t25QyojsL_bTgGkhNtjzvdfVTJGEXXcrzBqIit7Q" alt="Chef garnishing a Mediterranean dish with fresh herbs and olive oil in an intimate candlelit dining room" class="w-full aspect-[4/3] object-cover object-center" data-stitch-original-src="4b5823e1dda9f6d4===../../images/about_chef_plating.jpg">
+            </div>
+          </div>
+
+          <!-- About Copy & Highlights -->
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-10 h-0.5 bg-accent" aria-hidden="true"></span>
+              <span class="font-label text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">Our Story</span>
+            </div>
+
+            <h2 data-component-id="typography-display-about" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">More Than Just a Meal.</h2>
+
+            <p data-component-id="typography-body-about" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">At The Olive Table, every evening begins with sun-ripened Mediterranean harvests, time-honoured recipes, and an unhurried table shared with the people who matter most. From wood-fired coastal dishes to warm, attentive service, we craft moments meant to linger long after the last course.</p>
+
+            <!-- Three Highlights -->
+            <div class="w-full grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-xs">
+              <div class="flex items-center gap-gutter-sm p-gutter-md rounded-sm bg-light-surface-container-low border border-light-outline-variant/60">
+                <span class="material-symbols-outlined text-accent shrink-0" aria-hidden="true">eco</span>
+                <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Fresh Ingredients</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm p-gutter-md rounded-sm bg-light-surface-container-low border border-light-outline-variant/60">
+                <span class="material-symbols-outlined text-accent shrink-0" aria-hidden="true">skillet</span>
+                <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Passionate Chefs</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm p-gutter-md rounded-sm bg-light-surface-container-low border border-light-outline-variant/60">
+                <span class="material-symbols-outlined text-accent shrink-0" aria-hidden="true">room_service</span>
+                <span class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Warm Hospitality</span>
+              </div>
+            </div>
+
+            <!-- Discover Our Story CTA -->
+            <div class="pt-gutter-sm">
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 active:scale-[0.98] transition-colors transition-transform duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Discover Our Story</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Why Choose Us Section -->
+      <section id="why-choose-us" class="w-full bg-light-surface-container-low py-section-sm md:py-section-lg border-t border-light-outline-variant/50">
+        <div class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl flex flex-col gap-gutter-xl md:gap-section-sm">
+
+          <!-- Section Header -->
+          <div class="max-w-2xl mx-auto text-center flex flex-col items-center gap-gutter-md">
+            <div class="w-12 h-0.5 bg-accent" aria-hidden="true"></div>
+            <h2 data-component-id="typography-display-why" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">Why Choose Us</h2>
+            <p data-component-id="typography-body-why" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">Every detail—from our morning market deliveries to the final pour at your table—is guided by care and craft.</p>
+          </div>
+
+          <!-- Four Feature Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+
+            <!-- Card 1: Fresh Ingredients -->
+            <article class="group h-full flex flex-col items-start gap-gutter-md p-gutter-xl rounded-md bg-light-surface border border-light-outline-variant/70 hover:border-accent hover:-translate-y-1 transition-colors transition-transform duration-state-change ease-state-change">
+              <div class="w-12 h-12 rounded-sm bg-light-primary text-accent flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined" aria-hidden="true">eco</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Fresh Ingredients</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Quality ingredients sourced carefully.</p>
+            </article>
+
+            <!-- Card 2: Expert Chefs -->
+            <article class="group h-full flex flex-col items-start gap-gutter-md p-gutter-xl rounded-md bg-light-surface border border-light-outline-variant/70 hover:border-accent hover:-translate-y-1 transition-colors transition-transform duration-state-change ease-state-change">
+              <div class="w-12 h-12 rounded-sm bg-light-primary text-accent flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined" aria-hidden="true">restaurant_menu</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Expert Chefs</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Food prepared with creativity and passion.</p>
+            </article>
+
+            <!-- Card 3: Cozy Ambience -->
+            <article class="group h-full flex flex-col items-start gap-gutter-md p-gutter-xl rounded-md bg-light-surface border border-light-outline-variant/70 hover:border-accent hover:-translate-y-1 transition-colors transition-transform duration-state-change ease-state-change">
+              <div class="w-12 h-12 rounded-sm bg-light-primary text-accent flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined" aria-hidden="true">fireplace</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Cozy Ambience</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">A comfortable and welcoming atmosphere.</p>
+            </article>
+
+            <!-- Card 4: Exceptional Service -->
+            <article class="group h-full flex flex-col items-start gap-gutter-md p-gutter-xl rounded-md bg-light-surface border border-light-outline-variant/70 hover:border-accent hover:-translate-y-1 transition-colors transition-transform duration-state-change ease-state-change">
+              <div class="w-12 h-12 rounded-sm bg-light-primary text-accent flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined" aria-hidden="true">room_service</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Exceptional Service</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Friendly and attentive hospitality.</p>
+            </article>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Our Menu Section -->
+      <section id="menu" class="w-full bg-light-surface py-section-sm md:py-section-lg border-t border-light-outline-variant/50">
+        <div class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl flex flex-col gap-gutter-xl md:gap-section-sm">
+
+          <!-- Section Header & Category Filters -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="max-w-xl flex flex-col items-start gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-10 h-0.5 bg-accent" aria-hidden="true"></span>
+                <span class="font-label text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">Culinary Selection</span>
+              </div>
+              <h2 data-component-id="typography-display-menu" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">Explore Our Delicious Menu.</h2>
+              <p data-component-id="typography-body-menu" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">Carefully crafted dishes made with fresh ingredients.</p>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Menu categories">
+              <button type="button" role="tab" aria-selected="true" data-menu-filter="all" class="menu-filter-btn px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">All</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-menu-filter="starters" class="menu-filter-btn px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant/70 hover:border-accent font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Starters</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-menu-filter="main-course" class="menu-filter-btn px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant/70 hover:border-accent font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Main Course</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-menu-filter="desserts" class="menu-filter-btn px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant/70 hover:border-accent font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Desserts</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-menu-filter="beverages" class="menu-filter-btn px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant/70 hover:border-accent font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Beverages</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Food Menu Grid -->
+          <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- Dish 1: Margherita Pizza -->
+            <article data-menu-category="main-course" class="menu-card group h-full flex flex-col rounded-md overflow-hidden bg-light-surface-container-low border border-light-outline-variant/70 hover:border-accent hover:-translate-y-1 transition-colors transition-transform duration-state-change ease-state-change">
+              <div class="overflow-hidden aspect-[4/3] bg-light-surface-container-high">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDz3YEtkE_El-fSndzvKGz5HbstOAascgBchc5aRXDF_lvu57KxPrkFfXUJ1uQH8A9v7ufuCflB7MVpYALzkazsLF_vqQ1SkUtesgj4ApatolvI_QWIDEL0SxB3pi-72J_ph6PNQH78CpBfQ5mlR8PYx7HhzpkO_jjSwZHNkopJznk8gJwH2XE586q1Mcxwb2_dCuoHD-FZLNEyISEHxkolObMAlVsHXncd3osoYsOUxpKq54MLy9hrgFzu7TPyNw" alt="Wood-fired Margherita Pizza with fresh mozzarella and basil leaves" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="b42397987382c8ba===../../images/menu_margherita_pizza.jpg">
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Margherita Pizza</h3>
+                    <span class="font-mono text-title-md tabular-nums text-light-secondary shrink-0" data-design-text-token="title-md">₹299</span>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Hand-stretched sourdough crust baked with San Marzano tomatoes, buffalo mozzarella, and sweet basil.</p>
+                </div>
+                <span class="font-label text-label-md uppercase tracking-wider text-light-secondary" data-design-text-token="label-md">Main Course</span>
+              </div>
+            </article>
+
+            <!-- Dish 2: Creamy Alfredo Pasta -->
+            <article data-menu-category="main-course" class="menu-card group h-full flex flex-col rounded-md overflow-hidden bg-light-surface-container-low border border-light-outline-variant/70 hover:border-accent hover:-translate-y-1 transition-colors transition-transform duration-state-change ease-state-change">
+              <div class="overflow-hidden aspect-[4/3] bg-light-surface-container-high">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZQ-CzM35fuRGpXwzgasRniA2Yz2Zs5Bs5peI1hlbI_1pWLO_79NwPNaBb2TWgYoMnSbObVY8jN3Et6tCJSK8gJ2trF_aE_EHdPq36ixB8fnR-cif0K0UD39ZaovTySgCppKr8zPQ6aKKZiL9igo6OSIV0bQDcM-fOw1B9L1almoht2fbOAZfFg9q0lsm4h4rNvrsZX5TNckPRlESc1G17rm80exUhNHAXkZefHIaD3j_NcVNI08hSpTFo" alt="Creamy fettuccine Alfredo pasta topped with aged parmesan and cracked black pepper" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="5e3f4d18c488b65d===../../images/menu_alfredo_pasta.jpg">
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Creamy Alfredo Pasta</h3>
+                    <span class="font-mono text-title-md tabular-nums text-light-secondary shrink-0" data-design-text-token="title-md">₹349</span>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Silky ribbon pasta folded into roasted garlic cream, aged parmesan, and freshly cracked Tellicherry pepper.</p>
+                </div>
+                <span class="font-label text-label-md uppercase tracking-wider text-light-secondary" data-design-text-token="label-md">Main Course</span>
+              </div>
+            </article>
+
+            <!-- Dish 3: Grilled Paneer Steak -->
+            <article data-menu-category="main-course" class="menu-card group h-full flex flex-col rounded-md overflow-hidden bg-light-surface-container-low border border-light-outline-variant/70 hover:border-accent hover:-translate-y-1 transition-colors transition-transform duration-state-change ease-state-change">
+              <div class="overflow-hidden aspect-[4/3] bg-light-surface-container-high">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDcDiISWFrWyZJKg6SJ_M74Hj83mUl7Sl-YhZ6y5ATiB_XjZQQyjkr2MAUuC81Knve6HyTripQpAtes-YN7l9QmCahPIVdI-Wv5rQZqWKizmEoXzfsXVGxhFJ9kz_rrviSgoYrSTLXc22D3e-xj9M45EAtbHHdrKvUUXh_Ymx_q81CYF__5TnJOQFiADRz3VtQ389vgvZR-k7bz2b_mqhHZ5dPiQceaIzJx4C8tQkWlnCZTXFnqVOxKx0K9-rp9MTALhRc" alt="Herb-marinated grilled paneer steak with roasted vegetables and olive herb jus" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="894582e68237bc52===../../images/menu_grilled_paneer_steak.jpg">
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Grilled Paneer Steak</h3>
+                    <span class="font-mono text-title-md tabular-nums text-light-secondary shrink-0" data-design-text-token="title-md">₹329</span>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Char-grilled cottage cheese marinated in Mediterranean herbs, served with roasted baby vegetables and olive jus.</p>
+                </div>
+                <span class="font-label text-label-md uppercase tracking-wider text-light-secondary" data-design-text-token="label-md">Main Course</span>
+              </div>
+            </article>
+
+            <!-- Dish 4: Classic Veg Burger -->
+            <article data-menu-category="main-course" class="menu-card group h-full flex flex-col rounded-md overflow-hidden bg-light-surface-container-low border border-light-outline-variant/70 hover:border-accent hover:-translate-y-1 transition-colors transition-transform duration-state-change ease-state-change">
+              <div class="overflow-hidden aspect-[4/3] bg-light-surface-container-high">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCbVW-miQgwsHQgVHXMNueTRDP1zUH7U_TMphLhVwC4A0-ehHdLfZwqphLDU3g3IoHLLInG2QdXoeb89b8Yu4VPOnDZl9nMQ6HnCauq-quqsqNgLO7R4T-UbAvK6oXXWxmIOlW0eet3Jr_ILg6ggWHZbUF_TZrNG_d-RiYQo4qtSGa5rBKxaamVESHONOxfbXImHvNT11RTZGt27-SxIAW4r37gOFbDr9KSuU4vFZGrIuNUfSEJxy7Bh0rBe0ouERw" alt="Classic gourmet vegetarian burger on toasted brioche bun with golden fries" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="f075081bc79e06b4===../../images/menu_classic_veg_burger.jpg">
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Classic Veg Burger</h3>
+                    <span class="font-mono text-title-md tabular-nums text-light-secondary shrink-0" data-design-text-token="title-md">₹199</span>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Crisp garden-herb patty layered with aged cheddar, heirloom tomato, and house aioli on toasted brioche.</p>
+                </div>
+                <span class="font-label text-label-md uppercase tracking-wider text-light-secondary" data-design-text-token="label-md">Main Course</span>
+              </div>
+            </article>
+
+            <!-- Dish 5: Chocolate Lava Cake -->
+            <article data-menu-category="desserts" class="menu-card group h-full flex flex-col rounded-md overflow-hidden bg-light-surface-container-low border border-light-outline-variant/70 hover:border-accent hover:-translate-y-1 transition-colors transition-transform duration-state-change ease-state-change">
+              <div class="overflow-hidden aspect-[4/3] bg-light-surface-container-high">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB2UzvEZYX2P-R6Lldejh7Q1tGQOFVQyRpaEXdzj6-5fIlrXUCs4MKa4_yeHt5H5Jz0VTuE5XtkcThGRxzii05E7_giIalkCs7uMb5fUpGK8YA_p8QieqC7XKTiDlFyUsVQwmhJiB0U6QMMQbDxSUdV-ofepJjsyLRTzxsgUp2mQIbJ3dmUQjn78ZAbkPNS65buldokP03OA3omu_Jbr5asip-zUJ8uLxkFnUqEsxb7NvIuBLczxwGuX3kJy3jYYOIodQ" alt="Warm dark chocolate lava cake with molten ganache and vanilla bean gelato" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="4abe4c4185939b72===../../images/menu_chocolate_lava_cake.jpg">
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Chocolate Lava Cake</h3>
+                    <span class="font-mono text-title-md tabular-nums text-light-secondary shrink-0" data-design-text-token="title-md">₹179</span>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Warm single-origin dark chocolate fondant with a molten core, paired with Madagascar vanilla gelato.</p>
+                </div>
+                <span class="font-label text-label-md uppercase tracking-wider text-light-secondary" data-design-text-token="label-md">Desserts</span>
+              </div>
+            </article>
+
+            <!-- Dish 6: Fresh Garden Salad -->
+            <article data-menu-category="starters" class="menu-card group h-full flex flex-col rounded-md overflow-hidden bg-light-surface-container-low border border-light-outline-variant/70 hover:border-accent hover:-translate-y-1 transition-colors transition-transform duration-state-change ease-state-change">
+              <div class="overflow-hidden aspect-[4/3] bg-light-surface-container-high">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBUALkHxDfLv9nvcuQyX4oLPoeUVGkIzmuFnFKJ0ekoNZUJvIU2e-rzsUTMxdemouiu5PiaSGmd4JYk7DKZd_p6zgCL8ESoVpBMHv8lzyolnPOSxBl-JMzfiCkDnTJ4EugL67RmtJcWANHLqThJkd7x5AjR8sN_gMik-WtBh-ZveAMJ5tJPUl6x8JAWTmyNBIb8nG0h0Wwzq6l-mwzZgnZN8BkT93wiz9R-oZrAezRPdL8JUQ9ATJFMmVqvry0xEIO2" alt="Fresh Mediterranean garden salad with baby greens, cherry tomatoes, and Kalamata olives" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="ef21577e6ffcdcdb===../../images/menu_fresh_garden_salad.jpg">
+              </div>
+              <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-baseline justify-between gap-gutter-md">
+                    <h3 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Fresh Garden Salad</h3>
+                    <span class="font-mono text-title-md tabular-nums text-light-secondary shrink-0" data-design-text-token="title-md">₹229</span>
+                  </div>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">Crisp baby greens, heirloom cherry tomatoes, cucumber, and Kalamata olives in cold-pressed lemon olive oil.</p>
+                </div>
+                <span class="font-label text-label-md uppercase tracking-wider text-light-secondary" data-design-text-token="label-md">Starters</span>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- Empty State for Beverages Filter -->
+          <div id="menu-empty-state" hidden class="p-gutter-xl rounded-md bg-light-surface-container-low border border-light-outline-variant/70 text-center">
+            <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">Our artisanal mocktails, cold-pressed infusions, and curated wine pairings are presented tableside.</p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Chef's Special Section -->
+      <section id="chefs-special" class="w-full bg-light-primary text-light-on-primary py-section-sm md:py-section-lg">
+        <div class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-section-sm items-center">
+
+          <!-- Featured Dish Photography -->
+          <div class="lg:col-span-7">
+            <div class="relative rounded-md overflow-hidden border border-accent/40 bg-light-primary-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC0qyqaZDOcXswC-1hW1PaArjdK6dTA0NSDPCMETwm43msBKaYvgK5V3D4V07g72aJiePyaSII8vCSEy3c4yNfONriz0lYt__Go_iaDhX1vr_Gr2exapsX9uTHVb5zwfwLiD_SeVL7Ja0cdBUcir_yo_UpZtn0UfInCjKln12ssQH6iWCrOeZWQUcagBOYuUQJT8cD3yrmdq9rcWws7CogIKXREbLpCR69o07lhMStw9U7Bnj-PR2qXmoRW" alt="Signature Chef&#39;s Special plated on dark artisanal stoneware with saffron veloute and wild mushrooms" class="w-full aspect-[4/3] object-cover object-center" data-stitch-original-src="a2fb06a144e8c18e===../../images/chefs_special_dish.jpg">
+            </div>
+          </div>
+
+          <!-- Editorial Feature Copy -->
+          <div class="lg:col-span-5 flex flex-col items-start gap-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-10 h-0.5 bg-accent" aria-hidden="true"></span>
+              <span class="font-label text-label-md uppercase tracking-widest text-accent-soft" data-design-text-token="label-md">Chef&#39;s Selection</span>
+            </div>
+
+            <h2 data-component-id="typography-display-special" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-cream text-balance">Chef&#39;s Special of the Day.</h2>
+
+            <p data-component-id="typography-body-special" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-beige text-pretty max-w-prose">A signature creation prepared with fresh ingredients and extraordinary flavours.</p>
+
+            <div class="pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-sm bg-accent text-on-accent font-label text-label-lg hover:bg-accent-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 active:scale-[0.98] transition-colors transition-transform duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Discover More</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Customer Testimonials Section -->
+      <section id="testimonials" class="w-full bg-light-surface-container-low py-section-sm md:py-section-lg border-t border-light-outline-variant/50">
+        <div class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl flex flex-col gap-gutter-xl md:gap-section-sm">
+
+          <!-- Section Header -->
+          <div class="max-w-2xl mx-auto text-center flex flex-col items-center gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-10 h-0.5 bg-accent" aria-hidden="true"></span>
+              <span class="font-label text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">Guest Stories</span>
+              <span class="w-10 h-0.5 bg-accent" aria-hidden="true"></span>
+            </div>
+            <h2 data-component-id="typography-display-testimonials" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">What Our Guests Say.</h2>
+          </div>
+
+          <!-- Three Testimonial Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- Testimonial 1 -->
+            <article class="group h-full flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded-md bg-light-surface border border-light-outline-variant/70 hover:border-accent hover:-translate-y-1 transition-colors transition-transform duration-state-change ease-state-change">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-xs text-accent" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">&#34;Every course felt thoughtful and unhurried. The Grilled Paneer Steak and warm candlelight made our anniversary dinner unforgettable.&#34;</p>
+              </div>
+              <div class="flex items-center gap-gutter-md pt-gutter-sm border-t border-light-outline-variant/50">
+                <div class="w-11 h-11 rounded-full bg-light-primary text-accent font-headline text-title-md flex items-center justify-center shrink-0" aria-hidden="true">AN</div>
+                <div class="flex flex-col">
+                  <span class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Ananya Nair</span>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Verified Guest</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Testimonial 2 -->
+            <article class="group h-full flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded-md bg-light-surface border border-light-outline-variant/70 hover:border-accent hover:-translate-y-1 transition-colors transition-transform duration-state-change ease-state-change">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-xs text-accent" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">&#34;From the crisp garden salad to the molten chocolate lava cake, the flavours are remarkably fresh. Easily our favourite evening spot in town.&#34;</p>
+              </div>
+              <div class="flex items-center gap-gutter-md pt-gutter-sm border-t border-light-outline-variant/50">
+                <div class="w-11 h-11 rounded-full bg-light-primary text-accent font-headline text-title-md flex items-center justify-center shrink-0" aria-hidden="true">RK</div>
+                <div class="flex flex-col">
+                  <span class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Rohan Kapoor</span>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Verified Guest</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Testimonial 3 -->
+            <article class="group h-full flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded-md bg-light-surface border border-light-outline-variant/70 hover:border-accent hover:-translate-y-1 transition-colors transition-transform duration-state-change ease-state-change">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center gap-gutter-xs text-accent" aria-label="5 out of 5 stars">
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">&#34;Attentive hospitality without ever feeling intrusive. The Creamy Alfredo Pasta and olive-grove courtyard ambience keep us coming back.&#34;</p>
+              </div>
+              <div class="flex items-center gap-gutter-md pt-gutter-sm border-t border-light-outline-variant/50">
+                <div class="w-11 h-11 rounded-full bg-light-primary text-accent font-headline text-title-md flex items-center justify-center shrink-0" aria-hidden="true">SM</div>
+                <div class="flex flex-col">
+                  <span class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Sophia Menon</span>
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Verified Guest</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Restaurant Gallery Section -->
+      <section id="gallery" class="w-full bg-light-surface py-section-sm md:py-section-lg border-t border-light-outline-variant/50">
+        <div class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl flex flex-col gap-gutter-xl md:gap-section-sm">
+
+          <!-- Section Header -->
+          <div class="max-w-2xl mx-auto text-center flex flex-col items-center gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-10 h-0.5 bg-accent" aria-hidden="true"></span>
+              <span class="font-label text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">Visual Journal</span>
+              <span class="w-10 h-0.5 bg-accent" aria-hidden="true"></span>
+            </div>
+            <h2 data-component-id="typography-display-gallery" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">A Glimpse Into Our World.</h2>
+            <p data-component-id="typography-body-gallery" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">From morning prep in our open kitchen to candlelit evenings beneath the olive trees.</p>
+          </div>
+
+          <!-- Six-Image Modern Gallery Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+
+            <!-- Gallery 1: Beautifully Plated Dishes -->
+            <figure class="group relative rounded-md overflow-hidden border border-light-outline-variant/60 bg-light-surface-container-high aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKNkDJ2ec7i9tSkImM1nJ6xJX0SC7xe2ttOIDkDi3jhzi4jaeu0HK68fwpCKLMFazGWzXaanlRvyF2CrU1hZsMkw1Z6DYxtIHMegn-2cHTJ1sZcThQbvRgOQnLByVdJ_DLmNnieV-9r5e7vgST54i8i2mPbsTaup0TvRU1FoPTgWuWEE98uldWB5wYzh1L3hKDgBSIPF1VbS3f3VxWXkkH6efPcbs6sq5AvCbHy-lC6CuzCoF4rrbWcU5Fe1U" alt="Beautifully plated Mediterranean burrata and roasted heirloom tomatoes on artisanal stoneware" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="bd9f8138c014ebad===../../images/gallery_plated_dish.jpg">
+              <figcaption class="absolute inset-x-0 bottom-0 p-gutter-lg bg-gradient-to-t from-light-scrim/85 via-light-scrim/40 to-transparent">
+                <span class="font-headline text-headline-md text-cream" data-design-text-token="headline-md">Beautifully Plated Dishes</span>
+              </figcaption>
+            </figure>
+
+            <!-- Gallery 2: Restaurant Interior -->
+            <figure class="group relative rounded-md overflow-hidden border border-light-outline-variant/60 bg-light-surface-container-high aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDj3nPl5CIMj7y1JG3nSt9yeUrmkDtShLW9BP94MJZMAhbPB7o3eZSQiHqocMfdviGmw7CftNr8f5n7sfcv9IG_vI6KUSdoqwfum5MIRMtJKUXmQmM0yDFseu0j86IhWTT0XJnCm20wS62xbZW_GDk-8Cy2G-8INEYR6nEfhO9S5b_MI06v96irH_UlseN5NtzGc6MAzc0stAqfNamZgoggWkCRyCcRsYDFV9_Z6yhKtb6H9fqRe_rzFb4" alt="Upscale Mediterranean restaurant dining room with olive-green velvet banquettes and brass lighting" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="c8093e7de80da247===../../images/gallery_interior.jpg">
+              <figcaption class="absolute inset-x-0 bottom-0 p-gutter-lg bg-gradient-to-t from-light-scrim/85 via-light-scrim/40 to-transparent">
+                <span class="font-headline text-headline-md text-cream" data-design-text-token="headline-md">Restaurant Interior</span>
+              </figcaption>
+            </figure>
+
+            <!-- Gallery 3: Chefs Preparing Food -->
+            <figure class="group relative rounded-md overflow-hidden border border-light-outline-variant/60 bg-light-surface-container-high aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDAE3jzLBmATdWjAW371JmmHNcom8o6Lm0KGvk0cbPYg8h3g5AFD5bdGrFVNDu1ggwiFUROPHzHGdpaixhFITLZQb7fuVDF-eb6HkI3N51b7G4DCSZgpmDX7DIKkD8cvwwKFfjV7uTV3EEMm4D41vveMoPnFu1cEXJMIYexd8qZSjhnlgNcqH0TK6d1d4xTzHHpvIfwqerTbhrqiBVeaalWM1FKbgLQT0ZzvrNVLsY_gciNtd606Y0La5J0" alt="Two chefs preparing dishes together at an open kitchen pass with copper cookware" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="47f480ca8057006c===../../images/gallery_chef_prep.jpg">
+              <figcaption class="absolute inset-x-0 bottom-0 p-gutter-lg bg-gradient-to-t from-light-scrim/85 via-light-scrim/40 to-transparent">
+                <span class="font-headline text-headline-md text-cream" data-design-text-token="headline-md">Chefs Preparing Food</span>
+              </figcaption>
+            </figure>
+
+            <!-- Gallery 4: Dining Experiences -->
+            <figure class="group relative rounded-md overflow-hidden border border-light-outline-variant/60 bg-light-surface-container-high aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfPzrizYxjGdOst9J_B9w_tgFLFMQwQMF_Z4cl0nbhrn6EwBcbpAXoMOti3ddPTiXaKsLBSLDKnsokTdzRVTwYU1CEbPXGO3nXERK5vXNTXc3L92dHuLE2vLZSFl_inzZ7LIWk6BLJm8MHSlXSyfbIXlISDtRBuX49ltUc0seqRkSwrERTWw1-bk-UYejX96Ayikp0TRRiPP0BxyApUxlcwM_EZdNJfm3AZZYcHV4gXrmu24SiGt7XvayHwBCOVgBAmw" alt="Guests toasting over a candlelit Mediterranean dinner table" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="6cf7525a7e86115c===../../images/gallery_dining_experience.jpg">
+              <figcaption class="absolute inset-x-0 bottom-0 p-gutter-lg bg-gradient-to-t from-light-scrim/85 via-light-scrim/40 to-transparent">
+                <span class="font-headline text-headline-md text-cream" data-design-text-token="headline-md">Dining Experiences</span>
+              </figcaption>
+            </figure>
+
+            <!-- Gallery 5: Signature Desserts -->
+            <figure class="group relative rounded-md overflow-hidden border border-light-outline-variant/60 bg-light-surface-container-high aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC30vvsqo6PaZNmYnADw7FPXau2gHsYnfE685BSWF7a407Ha0ZHKPmAxjimAVNgcNFy6BcIYB2Tv951Al4ijGk4xZ4IYs1i0jmDCZNNTDgmW1M9k9Wos8sGHIuXZNuJJ3i2oX9SUt-5JV0SdaiKuCEOoukSM-kkUSGBX7EhUfyFggmDS9vRqlApqEZqp_eypRVByhytBpyp0G_U9snZerXw3c4z8W6l8jF9VVzNxGwMNVbtAfoHhsD43Da1VwvqIFRkiA" alt="Signature pistachio and saffron panna cotta garnished with rose petals and gold leaf" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="44610e1cf5a1b137===../../images/gallery_signature_dessert.jpg">
+              <figcaption class="absolute inset-x-0 bottom-0 p-gutter-lg bg-gradient-to-t from-light-scrim/85 via-light-scrim/40 to-transparent">
+                <span class="font-headline text-headline-md text-cream" data-design-text-token="headline-md">Signature Desserts</span>
+              </figcaption>
+            </figure>
+
+            <!-- Gallery 6: Restaurant Ambience -->
+            <figure class="group relative rounded-md overflow-hidden border border-light-outline-variant/60 bg-light-surface-container-high aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBH-SYvhSbWSutsIWOlvWGdF_33kwTatgpyfbd_Astb9bKF4Ag9_EqOg4kg2LAVZpRozILfTxWwmNeWm4MEPMOhNzL0cXYAXyltVMfZAcsETG6ySoLnihyXZQWtWwCLGhqDj2St39A9ewoeWWxK1DgssDs7byFMJBrtt-AGzyqEEplsq8YgFwWQgMzDtPVbXaSk6I4rhBX0QWX7B60IbIfKeY6mK4oLGEHnXokVbSn1KGFkcZGJD2r91Q" alt="Warm evening courtyard dining ambience with potted olive trees and glowing candles" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="d5857feda5949457===../../images/gallery_ambience.jpg">
+              <figcaption class="absolute inset-x-0 bottom-0 p-gutter-lg bg-gradient-to-t from-light-scrim/85 via-light-scrim/40 to-transparent">
+                <span class="font-headline text-headline-md text-cream" data-design-text-token="headline-md">Restaurant Ambience</span>
+              </figcaption>
+            </figure>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Table Reservation Section -->
+      <section id="reservations" class="w-full bg-light-surface-container-low py-section-sm md:py-section-lg border-t border-light-outline-variant/50">
+        <div class="max-w-4xl mx-auto px-page-margin md:px-gutter-xl flex flex-col gap-gutter-xl">
+
+          <!-- Section Header -->
+          <div class="max-w-2xl mx-auto text-center flex flex-col items-center gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-10 h-0.5 bg-accent" aria-hidden="true"></span>
+              <span class="font-label text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">Reservations</span>
+              <span class="w-10 h-0.5 bg-accent" aria-hidden="true"></span>
+            </div>
+            <h2 data-component-id="typography-display-reservations" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">Reserve Your Experience.</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Join us for an intimate dinner, family celebration, or evening tasting beneath the olive trees.
+            </p>
+          </div>
+
+          <!-- Reservation Form Card -->
+          <div class="rounded-md bg-light-surface border border-light-outline-variant/70 p-gutter-xl md:p-section-sm">
+            <form id="reservation-form" novalidate class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+
+              <!-- Full Name -->
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="res-name" class="font-label text-label-lg text-light-primary">
+                  <span data-design-text-token="label-lg">Full Name</span>
+                </label>
+                <input id="res-name" name="fullName" type="text" required placeholder="Ananya Nair" class="w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+
+              <!-- Email Address -->
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="res-email" class="font-label text-label-lg text-light-primary">
+                  <span data-design-text-token="label-lg">Email Address</span>
+                </label>
+                <input id="res-email" name="email" type="email" required placeholder="ananya@example.in" class="w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+
+              <!-- Phone Number -->
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="res-phone" class="font-label text-label-lg text-light-primary">
+                  <span data-design-text-token="label-lg">Phone Number</span>
+                </label>
+                <input id="res-phone" name="phone" type="tel" required placeholder="+91 98450 12345" class="w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+
+              <!-- Number of Guests -->
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="res-guests" class="font-label text-label-lg text-light-primary">
+                  <span data-design-text-token="label-lg">Number of Guests</span>
+                </label>
+                <select id="res-guests" name="guests" required class="w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  <option value>Select party size</option>
+                  <option value="1 Guest">1 Guest</option>
+                  <option value="2 Guests">2 Guests</option>
+                  <option value="3 Guests">3 Guests</option>
+                  <option value="4 Guests">4 Guests</option>
+                  <option value="5 Guests">5 Guests</option>
+                  <option value="6+ Guests">6+ Guests</option>
+                </select>
+              </div>
+
+              <!-- Reservation Date -->
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="res-date" class="font-label text-label-lg text-light-primary">
+                  <span data-design-text-token="label-lg">Reservation Date</span>
+                </label>
+                <input id="res-date" name="date" type="date" required class="w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+
+              <!-- Reservation Time -->
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="res-time" class="font-label text-label-lg text-light-primary">
+                  <span data-design-text-token="label-lg">Reservation Time</span>
+                </label>
+                <select id="res-time" name="time" required class="w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  <option value>Select seating time</option>
+                  <option value="12:30 PM">12:30 PM (Lunch)</option>
+                  <option value="1:30 PM">1:30 PM (Lunch)</option>
+                  <option value="6:30 PM">6:30 PM (Dinner)</option>
+                  <option value="7:30 PM">7:30 PM (Dinner)</option>
+                  <option value="8:30 PM">8:30 PM (Dinner)</option>
+                  <option value="9:30 PM">9:30 PM (Dinner)</option>
+                </select>
+              </div>
+
+              <!-- Special Requests -->
+              <div class="sm:col-span-2 flex flex-col gap-gutter-xs">
+                <label for="res-requests" class="font-label text-label-lg text-light-primary">
+                  <span data-design-text-token="label-lg">Special Requests</span>
+                </label>
+                <textarea id="res-requests" name="requests" rows="3" placeholder="Dietary preferences, anniversary celebration, or courtyard seating..." class="w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+              </div>
+
+              <!-- Validation Error Message -->
+              <div id="res-error" hidden role="alert" class="sm:col-span-2 p-gutter-md rounded-sm bg-light-surface-container-low text-light-error border border-light-error font-body text-body-md">
+                <span data-design-text-token="body-md">Please complete all required reservation fields with valid details.</span>
+              </div>
+
+              <!-- Submit Button -->
+              <div class="sm:col-span-2 pt-gutter-xs">
+                <!-- COMPONENT: button-primary -->
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-sm bg-accent text-on-accent font-label text-label-lg hover:bg-accent-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 active:scale-[0.99] transition-colors transition-transform duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">event_available</span>
+                  <span data-design-text-token="label-lg">Confirm Reservation</span>
+                </button>
+              </div>
+
+            </form>
+
+            <!-- Success Confirmation Feedback -->
+            <div id="res-success" hidden role="status" class="flex flex-col items-center text-center gap-gutter-md py-gutter-lg">
+              <div class="w-12 h-12 rounded-full bg-light-primary text-accent flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+              </div>
+              <h3 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">Table Reserved.</h3>
+              <p id="res-success-summary" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg"></p>
+              <button id="res-reset-btn" type="button" class="mt-gutter-sm inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Make Another Reservation</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="w-full bg-light-surface py-section-sm md:py-section-lg border-t border-light-outline-variant/50">
+        <div class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+
+          <!-- Contact Details -->
+          <div class="lg:col-span-5 flex flex-col justify-between gap-gutter-xl">
+            <div class="flex flex-col items-start gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-10 h-0.5 bg-accent" aria-hidden="true"></span>
+                <span class="font-label text-label-md uppercase tracking-widest text-light-secondary" data-design-text-token="label-md">Visit Us</span>
+              </div>
+              <h2 data-component-id="typography-display-contact" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-primary text-balance">Contact &amp; Hours.</h2>
+            </div>
+
+            <div class="flex flex-col gap-gutter-lg">
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-accent shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md uppercase tracking-wider text-light-secondary" data-design-text-token="label-md">Address</span>
+                  <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">14 Olive Grove Lane, Indiranagar, Bengaluru 560038</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-accent shrink-0 mt-0.5" aria-hidden="true">call</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md uppercase tracking-wider text-light-secondary" data-design-text-token="label-md">Phone</span>
+                  <p class="font-mono text-body-md tabular-nums text-light-on-surface" data-design-text-token="body-md">+91 80 4123 7890</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-accent shrink-0 mt-0.5" aria-hidden="true">mail</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md uppercase tracking-wider text-light-secondary" data-design-text-token="label-md">Email</span>
+                  <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">reservations@theolivetable.in</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-accent shrink-0 mt-0.5" aria-hidden="true">schedule</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md uppercase tracking-wider text-light-secondary" data-design-text-token="label-md">Opening Hours</span>
+                  <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Tuesday – Sunday: 12:00 PM – 11:00 PM</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Monday: Closed for Culinary Prep</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Media Icons -->
+            <div class="flex items-center gap-gutter-md pt-gutter-sm">
+              <a href="#contact" aria-label="Instagram" class="w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-primary hover:border-accent hover:bg-accent hover:text-on-accent flex items-center justify-center transition-colors duration-state-change ease-state-change">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </a>
+              <a href="#contact" aria-label="Facebook" class="w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-primary hover:border-accent hover:bg-accent hover:text-on-accent flex items-center justify-center transition-colors duration-state-change ease-state-change">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                </svg>
+              </a>
+              <a href="#contact" aria-label="YouTube" class="w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-primary hover:border-accent hover:bg-accent hover:text-on-accent flex items-center justify-center transition-colors duration-state-change ease-state-change">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                  <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Architectural Map Placeholder -->
+          <div class="lg:col-span-7">
+            <div class="relative h-full min-h-[360px] rounded-md overflow-hidden border border-light-outline-variant/70 bg-light-surface-container flex items-center justify-center">
+              <svg class="absolute inset-0 w-full h-full text-light-outline-variant/50" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <rect width="800" height="500" fill="none"></rect>
+                <path d="M0 110 L800 155 M0 250 L800 220 M0 385 L800 410" stroke="currentColor" stroke-width="10"></path>
+                <path d="M160 0 L130 500 M395 0 L420 500 M630 0 L590 500" stroke="currentColor" stroke-width="8"></path>
+                <path d="M0 190 L800 175 M270 0 L285 500 M515 0 L495 500" stroke="currentColor" stroke-width="3" stroke-dasharray="6 6"></path>
+                <circle cx="408" cy="235" r="90" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"></circle>
+              </svg>
+
+              <!-- Location Pin & Address Card -->
+              <div class="relative z-10 flex flex-col items-center gap-gutter-sm px-gutter-lg text-center">
+                <div class="w-14 h-14 rounded-full bg-light-primary text-accent flex items-center justify-center border-2 border-accent">
+                  <span class="material-symbols-outlined text-headline-md" aria-hidden="true">restaurant</span>
+                </div>
+                <div class="px-gutter-lg py-gutter-md rounded-md bg-light-surface border border-light-outline-variant">
+                  <p class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">THE OLIVE TABLE</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">14 Olive Grove Lane, Indiranagar · Valet Parking Available</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full bg-light-primary text-light-on-primary border-t border-accent/30">
+      <div class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl py-section-sm md:py-section-lg grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-xl">
+
+        <!-- Brand & Description -->
+        <div class="lg:col-span-4 flex flex-col items-start gap-gutter-md">
+          <a href="#home" class="inline-flex items-center gap-gutter-sm">
+            <svg class="w-8 h-8 text-accent shrink-0" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <circle cx="18" cy="18" r="16.5" stroke="currentColor" stroke-width="1.25"></circle>
+              <path d="M11 24C14.5 21.5 19.5 16.5 24.5 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+              <ellipse cx="15" cy="15.5" rx="2.4" ry="4" transform="rotate(-35 15 15.5)" fill="currentColor" class="text-cream"></ellipse>
+              <ellipse cx="21" cy="20" rx="2.2" ry="3.8" transform="rotate(20 21 20)" fill="currentColor" class="text-accent-soft"></ellipse>
+              <circle cx="19.5" cy="14" r="2.1" fill="currentColor" class="text-accent"></circle>
+            </svg>
+            <span class="font-headline text-headline-md tracking-wider text-cream uppercase" data-design-text-token="headline-md">THE OLIVE TABLE</span>
+          </a>
+          <p class="font-body text-body-md text-beige text-pretty max-w-xs" data-design-text-token="body-md">
+            Mediterranean-inspired fine dining crafted with seasonal harvests, wood-fired warmth, and unhurried hospitality.
+          </p>
+        </div>
+
+        <!-- Quick Navigation Links -->
+        <div class="lg:col-span-2 flex flex-col gap-gutter-md">
+          <h3 class="font-label text-label-md uppercase tracking-widest text-accent-soft" data-design-text-token="label-md">Explore</h3>
+          <nav class="flex flex-col gap-gutter-sm" aria-label="Footer navigation">
+            <a href="#home" class="font-body text-body-md text-beige hover:text-accent transition-colors duration-state-change ease-state-change"><span data-design-text-token="body-md">Home</span></a>
+            <a href="#about" class="font-body text-body-md text-beige hover:text-accent transition-colors duration-state-change ease-state-change"><span data-design-text-token="body-md">About</span></a>
+            <a href="#menu" class="font-body text-body-md text-beige hover:text-accent transition-colors duration-state-change ease-state-change"><span data-design-text-token="body-md">Menu</span></a>
+            <a href="#gallery" class="font-body text-body-md text-beige hover:text-accent transition-colors duration-state-change ease-state-change"><span data-design-text-token="body-md">Gallery</span></a>
+            <a href="#reservations" class="font-body text-body-md text-beige hover:text-accent transition-colors duration-state-change ease-state-change"><span data-design-text-token="body-md">Reservations</span></a>
+            <a href="#contact" class="font-body text-body-md text-beige hover:text-accent transition-colors duration-state-change ease-state-change"><span data-design-text-token="body-md">Contact</span></a>
+          </nav>
+        </div>
+
+        <!-- Opening Hours -->
+        <div class="lg:col-span-3 flex flex-col gap-gutter-md">
+          <h3 class="font-label text-label-md uppercase tracking-widest text-accent-soft" data-design-text-token="label-md">Opening Hours</h3>
+          <div class="flex flex-col gap-gutter-xs font-body text-body-md text-beige">
+            <p data-design-text-token="body-md">Tue – Sun: 12:00 PM – 11:00 PM</p>
+            <p data-design-text-token="body-md">Lunch Seating: 12:00 PM – 3:30 PM</p>
+            <p data-design-text-token="body-md">Dinner Seating: 6:30 PM – 11:00 PM</p>
+            <p class="text-accent-soft" data-design-text-token="body-md">Monday: Closed</p>
+          </div>
+        </div>
+
+        <!-- Contact & Social Links -->
+        <div class="lg:col-span-3 flex flex-col gap-gutter-md">
+          <h3 class="font-label text-label-md uppercase tracking-widest text-accent-soft" data-design-text-token="label-md">Contact</h3>
+          <div class="flex flex-col gap-gutter-xs font-body text-body-md text-beige">
+            <p data-design-text-token="body-md">14 Olive Grove Lane, Indiranagar</p>
+            <p class="font-mono tabular-nums" data-design-text-token="body-md">+91 80 4123 7890</p>
+            <p data-design-text-token="body-md">reservations@theolivetable.in</p>
+          </div>
+          <div class="flex items-center gap-gutter-md pt-gutter-xs">
+            <a href="#contact" aria-label="Instagram" class="text-beige hover:text-accent transition-colors duration-state-change ease-state-change font-label text-label-md"><span data-design-text-token="label-md">Instagram</span></a>
+            <a href="#contact" aria-label="Facebook" class="text-beige hover:text-accent transition-colors duration-state-change ease-state-change font-label text-label-md"><span data-design-text-token="label-md">Facebook</span></a>
+            <a href="#contact" aria-label="YouTube" class="text-beige hover:text-accent transition-colors duration-state-change ease-state-change font-label text-label-md"><span data-design-text-token="label-md">YouTube</span></a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright Bar -->
+      <div class="border-t border-light-on-primary/15">
+        <div class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-beige/80 font-label text-label-md">
+          <p data-design-text-token="label-md">© 2026 The Olive Table. All rights reserved.</p>
+          <p data-design-text-token="label-md">Crafted for memorable dining.</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const openBtn = document.getElementById('mobile-menu-open');
+      const closeBtn = document.getElementById('mobile-menu-close');
+      const drawer = document.getElementById('mobile-nav-drawer');
+
+      function closeDrawer() {
+        if (drawer && drawer.open) {
+          drawer.close();
+          if (openBtn) openBtn.setAttribute('aria-expanded', 'false');
+        }
+      }
+
+      if (openBtn && closeBtn && drawer) {
+        openBtn.addEventListener('click', function () {
+          drawer.showModal();
+          openBtn.setAttribute('aria-expanded', 'true');
+        });
+
+        closeBtn.addEventListener('click', closeDrawer);
+
+        drawer.addEventListener('click', function (event) {
+          if (event.target === drawer) {
+            closeDrawer();
+          }
+        });
+
+        drawer.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', closeDrawer);
+        });
+      }
+
+      // Wire CTA buttons to sections
+      document.querySelectorAll('button').forEach(function (btn) {
+        const label = btn.textContent.trim();
+        if (label.includes('Book a Table') || label.includes('Reserve a Table')) {
+          btn.addEventListener('click', function () {
+            closeDrawer();
+            const target = document.getElementById('reservations');
+            if (target) target.scrollIntoView({ behavior: 'smooth' });
+          });
+        } else if (label.includes('Explore Our Menu') || label.includes('Discover More')) {
+          btn.addEventListener('click', function () {
+            const target = document.getElementById('menu');
+            if (target) target.scrollIntoView({ behavior: 'smooth' });
+          });
+        } else if (label.includes('Discover Our Story')) {
+          btn.addEventListener('click', function () {
+            const target = document.getElementById('why-choose-us');
+            if (target) target.scrollIntoView({ behavior: 'smooth' });
+          });
+        }
+      });
+
+      // Menu Category Filtering
+      const filterButtons = document.querySelectorAll('.menu-filter-btn');
+      const menuCards = document.querySelectorAll('.menu-card');
+      const emptyState = document.getElementById('menu-empty-state');
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const filter = btn.getAttribute('data-menu-filter');
+          let visibleCount = 0;
+
+          filterButtons.forEach(function (b) {
+            const isActive = b === btn;
+            b.setAttribute('aria-selected', isActive ? 'true' : 'false');
+            b.classList.toggle('bg-light-primary', isActive);
+            b.classList.toggle('text-light-on-primary', isActive);
+            b.classList.toggle('bg-light-surface-container-low', !isActive);
+            b.classList.toggle('text-light-on-surface-variant', !isActive);
+            b.classList.toggle('border', !isActive);
+            b.classList.toggle('border-light-outline-variant/70', !isActive);
+          });
+
+          menuCards.forEach(function (card) {
+            const category = card.getAttribute('data-menu-category');
+            const matches = filter === 'all' || category === filter;
+            card.classList.toggle('hidden', !matches);
+            if (matches) visibleCount += 1;
+          });
+
+          if (emptyState) {
+            emptyState.hidden = visibleCount > 0;
+          }
+        });
+      });
+
+      // Reservation Form Validation & Feedback
+      const resForm = document.getElementById('reservation-form');
+      const resError = document.getElementById('res-error');
+      const resSuccess = document.getElementById('res-success');
+      const resSummary = document.getElementById('res-success-summary');
+      const resReset = document.getElementById('res-reset-btn');
+      const resDateInput = document.getElementById('res-date');
+
+      if (resDateInput) {
+        const today = new Date().toISOString().split('T')[0];
+        resDateInput.setAttribute('min', today);
+      }
+
+      if (resForm && resError && resSuccess && resSummary) {
+        resForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+          const name = document.getElementById('res-name').value.trim();
+          const email = document.getElementById('res-email').value.trim();
+          const phone = document.getElementById('res-phone').value.trim();
+          const guests = document.getElementById('res-guests').value;
+          const date = document.getElementById('res-date').value;
+          const time = document.getElementById('res-time').value;
+
+          const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+          if (!name || !emailValid || !phone || !guests || !date || !time) {
+            resError.hidden = false;
+            return;
+          }
+
+          resError.hidden = true;
+          resForm.classList.add('hidden');
+          resSummary.textContent = 'Thank you, ' + name + '. Your table for ' + guests + ' on ' + date + ' at ' + time + ' is confirmed. A confirmation has been sent to ' + email + '.';
+          resSuccess.hidden = false;
+        });
+
+        if (resReset) {
+          resReset.addEventListener('click', function () {
+            resForm.reset();
+            resSuccess.hidden = true;
+            resForm.classList.remove('hidden');
+          });
+        }
+      }
+    })();
+  </script>
+
+
+</body></html>
